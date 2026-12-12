@@ -90,4 +90,8 @@ For upgrades, give the new Workflow.md to the agent and ask it to compare the pr
 
 **Version 1.0** is ready for trials. Planned work includes real project examples, CLI regression tests, and controlled workflow comparisons. The evaluation guide at the end of [Workflow.md](Workflow.md) covers first-pass acceptance, time, and human intervention. Productivity gains remain unverified.
 
-[Report a problem or share a case](https://github.com/Arthur-Yue611/Personal-Agent-Workflow/issues) with the project type, agent, expected behavior, and observed result. Remove private code and credentials.
+[Report a problem or share a case](https://github.com/GeminixYue/Personal-Agent-Workflow/issues) with the project type, agent, expected behavior, and observed result. Remove private code and credentials.
+
+## License
+
+The code and documentation are available under the [MIT License](LICENSE). For citation details, see [CITATION.cff](CITATION.cff).

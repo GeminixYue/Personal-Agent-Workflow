@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use or adapt PAW, please cite this work in your references or project documentation."
+title: "Personal Agent Workflow (PAW)"
+authors:
+  - name: "GeminixYue"
+    website: "https://github.com/GeminixYue"
+repository-code: "https://github.com/GeminixYue/Personal-Agent-Workflow"
+version: "1.0.0"
+license: MIT

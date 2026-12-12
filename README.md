@@ -122,4 +122,8 @@ PAW 当前版本为 **1.0**。接下来计划补充真实项目的配置示例�
 
 我们会重点关注三个问题：首次交付能否通过验收、完成任务需要多久、开发者需要介入几次。具体评测方法见 [Workflow.md](Workflow.md) 末尾。实际效果还有待验证。
 
-欢迎在 [GitHub Issues](https://github.com/Arthur-Yue611/Personal-Agent-Workflow/issues) 分享使用体验。反馈问题时，请注明项目类型、使用的编程工具、预期结果和实际表现，并删去私密代码和凭据。
+欢迎在 [GitHub Issues](https://github.com/GeminixYue/Personal-Agent-Workflow/issues) 分享使用体验。反馈问题时，请注明项目类型、使用的编程工具、预期结果和实际表现，并删去私密代码和凭据。
+
+## 许可证
+
+本项目的代码和文档均采用 [MIT 许可证](LICENSE)。如需引用 PAW，可参考 [CITATION.cff](CITATION.cff)。
